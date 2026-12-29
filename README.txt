@@ -1,0 +1,1 @@
+CMG.fyi standalone opening page\n\nUpload the contents of this folder to the root of your website deployment.\nKeep index.html, styles.css, script.js, and the assets folder together.\n\nThe page automatically starts the 13.5-second silent GIF. When it finishes, the short message and Replay introduction link appear. The replay link restarts the GIF.\n
